@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#FF000000</color>
+    <color name="bg_popup">#FF121212</color>
+    <color name="text_main">#FFFFFFFF</color>
+    <color name="text_secondary">#FFA0A0A0</color>
+    <color name="accent">#FFFFD700</color>
+    <color name="icon_tint">#FFFFD700</color>
+    <color name="highlight">#FF1A1A1A</color>
+    <color name="divider">#FF333333</color>
+</resources>
