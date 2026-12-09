@@ -1,0 +1,23 @@
+name: Build MiXplorer Theme
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Package to .mit
+        run: |
+          zip -r tema-gold-amoled.mit properties.xml
+
+      - name: Upload Theme
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tema-MiXplorer-Asli
+          path: tema-gold-amoled.mit
