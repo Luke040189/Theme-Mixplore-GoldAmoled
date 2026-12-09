@@ -2,9 +2,9 @@
 <properties>
 
 	<!-- Versi MiXplorer: 6.33.x -->
-	<!-- Tema: Gold AMOLED -->
+	<!-- Tema: Titanium Minimalist -->
 	
-	<entry key="title">Gold AMOLED</entry>
+	<entry key="title">Titanium AMOLED</entry>
 	<entry key="author">Luke040189</entry>
  
 	<!-- General -->
@@ -30,30 +30,30 @@
     <!-- HIGHLIGHT (Warna saat dipilih) -->
     <entry key="highlight_bar_action_buttons">#ff1a1a1a</entry>
     <entry key="highlight_bar_main_buttons">#ff1a1a1a</entry>
-    <entry key="highlight_bar_tab_buttons">#ffffd700</entry>
+    <entry key="highlight_bar_tab_buttons">#ffb0bec5</entry>
     <entry key="highlight_bar_tool_buttons">#ff1a1a1a</entry>
     <entry key="highlight_grid_item">#ff1a1a1a</entry>
     <entry key="highlight_popup_list_item">#ff1a1a1a</entry>
 
     <!-- SYNTAX (Kode warna di editor) -->
     <entry key="syntax_attr">#ffffffff</entry>
-    <entry key="syntax_attr_value">#ffffd700</entry>
+    <entry key="syntax_attr_value">#ffb0bec5</entry>
     <entry key="syntax_comment">#ffa0a0a0</entry>
-    <entry key="syntax_keyword">#ffffd700</entry>
-    <entry key="syntax_string">#ffffc107</entry>
+    <entry key="syntax_keyword">#ffb0bec5</entry>
+    <entry key="syntax_string">#ff90a4ae</entry>
     <entry key="syntax_symbol">#ffffffff</entry>
 
     <!-- TEXT (Putih & Abu Terang) -->
     <entry key="text_bar_main_primary">#ffffffff</entry>
     <entry key="text_bar_main_secondary">#ffa0a0a0</entry>
     <entry key="text_bar_tab_default">#ffa0a0a0</entry>
-    <entry key="text_bar_tab_selected">#ffffd700</entry>
-    <entry key="text_button">#ffffd700</entry>
+    <entry key="text_bar_tab_selected">#ffb0bec5</entry>
+    <entry key="text_button">#ffb0bec5</entry>
     <entry key="text_button_inverse">#ffffffff</entry>
     <entry key="text_editor_foreground">#ffffffff</entry>
     <entry key="text_edit_box">#ffffffff</entry>
     <entry key="text_edit_box_hint">#ffa0a0a0</entry>
-    <entry key="text_edit_selection_background">#ffffd700</entry>
+    <entry key="text_edit_selection_background">#ffb0bec5</entry>
     <entry key="text_edit_selection_foreground">#ff000000</entry>
     <entry key="text_filter_box">#ffffffff</entry>
     <entry key="text_filter_box_hint">#ffa0a0a0</entry>
@@ -61,9 +61,9 @@
     <entry key="text_grid_primary_inverse">#ff000000</entry>
     <entry key="text_grid_secondary">#ffa0a0a0</entry>
     <entry key="text_grid_secondary_inverse">#ff000000</entry>
-    <entry key="text_link">#ffffd700</entry>
-    <entry key="text_link_pressed">#ffffc107</entry>
-    <entry key="text_popup_header">#ffffd700</entry>
+    <entry key="text_link">#ffb0bec5</entry>
+    <entry key="text_link_pressed">#ff90a4ae</entry>
+    <entry key="text_popup_header">#ffb0bec5</entry>
     <entry key="text_popup_primary">#ffffffff</entry>
     <entry key="text_popup_primary_inverse">#ff000000</entry>
     <entry key="text_popup_secondary">#ffa0a0a0</entry>
@@ -73,28 +73,28 @@
     <!-- TINT ICONS (Ikon & Tombol) -->
     <entry key="tint_bar_action_icons">#ffffffff</entry>
     <entry key="tint_bar_main_icons">#ffffffff</entry>
-    <entry key="tint_bar_tab_icons">#ffffd700</entry>
+    <entry key="tint_bar_tab_icons">#ffb0bec5</entry>
     <entry key="tint_bar_tools_icons">#ffffffff</entry>
     <entry key="tint_divider_files">#ff333333</entry>
     <entry key="tint_divider_popup_list">#ff333333</entry>
     <entry key="tint_divider_settings">#ff333333</entry>
-    <entry key="tint_folder">#ffffd700</entry>
+    <entry key="tint_folder">#ffb0bec5</entry>
     <entry key="tint_grid_item">#ffffffff</entry>
     <entry key="tint_navigation_bar">#ff000000</entry>
-    <entry key="tint_notification_buttons">#ffffd700</entry>
+    <entry key="tint_notification_buttons">#ffb0bec5</entry>
     <entry key="tint_page_separator">#ff333333</entry>
     <entry key="tint_popup_bg">#ff121212</entry>
     <entry key="tint_popup_controls">#ffffffff</entry>
-    <entry key="tint_popup_controls_pressed">#ffffd700</entry>
-    <entry key="tint_popup_icons">#ffffd700</entry>
-    <entry key="tint_progress_bar">#ffffd700</entry>
+    <entry key="tint_popup_controls_pressed">#ffb0bec5</entry>
+    <entry key="tint_popup_icons">#ffb0bec5</entry>
+    <entry key="tint_progress_bar">#ffb0bec5</entry>
     <entry key="tint_progress_track">#ff333333</entry>
-    <entry key="tint_scroll_thumbs">#ffffd700</entry>
+    <entry key="tint_scroll_thumbs">#ffb0bec5</entry>
     <entry key="tint_status_bar">#ff000000</entry>
     <entry key="tint_tab_indicator">#ff000000</entry>
-    <entry key="tint_tab_indicator_selected">#ffffd700</entry>
+    <entry key="tint_tab_indicator_selected">#ffb0bec5</entry>
     <entry key="tint_widget_off">#ff424242</entry>
-    <entry key="tint_widget_on">#ffffd700</entry>
+    <entry key="tint_widget_on">#ffb0bec5</entry>
     
     <!-- SPLASH SCREEN -->
     <entry key="splash_screen">#ff000000</entry>
