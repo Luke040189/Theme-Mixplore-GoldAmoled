@@ -1,101 +1,77 @@
 <?xml version="1.0" encoding="utf-8"?>
 <properties>
-
-	<!-- Versi MiXplorer: 6.33.x -->
-	<!-- Tema: Titanium Minimalist -->
-	
-	<entry key="title">Titanium AMOLED</entry>
-	<entry key="author">Luke040189</entry>
- 
-	<!-- General -->
-	<entry key="density">320</entry>
-	<entry key="thumb_size">76</entry> 
-	<entry key="thumb_quality">70</entry> 
-	<entry key="wallpaper">false</entry>
-	<entry key="translucent_system_bars">false</entry>
-	<entry key="background_dim">100</entry> 
-	<entry key="uppercase_buttons">true</entry>
-    <entry key="menu_overlap_anchor">false</entry>
-    <entry key="bold_grid_primary_text">true</entry>
-    <entry key="square_icons">true</entry>
-    	
-    <!-- BACKGROUND (AMOLED) -->
-    <entry key="bg_bar_action">#ff000000</entry>
-    <entry key="bg_bar_main">#ff000000</entry>
-    <entry key="bg_bar_tab">#ff000000</entry>
-    <entry key="bg_bar_tools">#ff000000</entry>
-    <entry key="bg_color_player">#ff000000</entry>
-    <entry key="bg_page">#ff000000</entry>
-
-    <!-- HIGHLIGHT (Warna saat dipilih) -->
-    <entry key="highlight_bar_action_buttons">#ff1a1a1a</entry>
-    <entry key="highlight_bar_main_buttons">#ff1a1a1a</entry>
-    <entry key="highlight_bar_tab_buttons">#ffb0bec5</entry>
-    <entry key="highlight_bar_tool_buttons">#ff1a1a1a</entry>
-    <entry key="highlight_grid_item">#ff1a1a1a</entry>
-    <entry key="highlight_popup_list_item">#ff1a1a1a</entry>
-
-    <!-- SYNTAX (Kode warna di editor) -->
-    <entry key="syntax_attr">#ffffffff</entry>
-    <entry key="syntax_attr_value">#ffb0bec5</entry>
-    <entry key="syntax_comment">#ffa0a0a0</entry>
-    <entry key="syntax_keyword">#ffb0bec5</entry>
-    <entry key="syntax_string">#ff90a4ae</entry>
-    <entry key="syntax_symbol">#ffffffff</entry>
-
-    <!-- TEXT (Putih & Abu Terang) -->
-    <entry key="text_bar_main_primary">#ffffffff</entry>
-    <entry key="text_bar_main_secondary">#ffa0a0a0</entry>
-    <entry key="text_bar_tab_default">#ffa0a0a0</entry>
-    <entry key="text_bar_tab_selected">#ffb0bec5</entry>
-    <entry key="text_button">#ffb0bec5</entry>
-    <entry key="text_button_inverse">#ffffffff</entry>
-    <entry key="text_editor_foreground">#ffffffff</entry>
-    <entry key="text_edit_box">#ffffffff</entry>
-    <entry key="text_edit_box_hint">#ffa0a0a0</entry>
-    <entry key="text_edit_selection_background">#ffb0bec5</entry>
-    <entry key="text_edit_selection_foreground">#ff000000</entry>
-    <entry key="text_filter_box">#ffffffff</entry>
-    <entry key="text_filter_box_hint">#ffa0a0a0</entry>
-    <entry key="text_grid_primary">#ffffffff</entry>
-    <entry key="text_grid_primary_inverse">#ff000000</entry>
-    <entry key="text_grid_secondary">#ffa0a0a0</entry>
-    <entry key="text_grid_secondary_inverse">#ff000000</entry>
-    <entry key="text_link">#ffb0bec5</entry>
-    <entry key="text_link_pressed">#ff90a4ae</entry>
-    <entry key="text_popup_header">#ffb0bec5</entry>
-    <entry key="text_popup_primary">#ffffffff</entry>
-    <entry key="text_popup_primary_inverse">#ff000000</entry>
-    <entry key="text_popup_secondary">#ffa0a0a0</entry>
-    <entry key="text_popup_secondary_inverse">#ff000000</entry>
-    <entry key="text_scroll_overlay">#ffffffff</entry>
-
-    <!-- TINT ICONS (Ikon & Tombol) -->
-    <entry key="tint_bar_action_icons">#ffffffff</entry>
-    <entry key="tint_bar_main_icons">#ffffffff</entry>
-    <entry key="tint_bar_tab_icons">#ffb0bec5</entry>
-    <entry key="tint_bar_tools_icons">#ffffffff</entry>
-    <entry key="tint_divider_files">#ff333333</entry>
-    <entry key="tint_divider_popup_list">#ff333333</entry>
-    <entry key="tint_divider_settings">#ff333333</entry>
-    <entry key="tint_folder">#ffb0bec5</entry>
-    <entry key="tint_grid_item">#ffffffff</entry>
-    <entry key="tint_navigation_bar">#ff000000</entry>
-    <entry key="tint_notification_buttons">#ffb0bec5</entry>
-    <entry key="tint_page_separator">#ff333333</entry>
-    <entry key="tint_popup_bg">#ff121212</entry>
-    <entry key="tint_popup_controls">#ffffffff</entry>
-    <entry key="tint_popup_controls_pressed">#ffb0bec5</entry>
-    <entry key="tint_popup_icons">#ffb0bec5</entry>
-    <entry key="tint_progress_bar">#ffb0bec5</entry>
-    <entry key="tint_progress_track">#ff333333</entry>
-    <entry key="tint_scroll_thumbs">#ffb0bec5</entry>
-    <entry key="tint_status_bar">#ff000000</entry>
-    <entry key="tint_tab_indicator">#ff000000</entry>
-    <entry key="tint_tab_indicator_selected">#ffb0bec5</entry>
-    <entry key="tint_widget_off">#ff424242</entry>
-    <entry key="tint_widget_on">#ffb0bec5</entry>
+	<entry key="title">iOS Frosted Glass</entry>
+    <entry key="author">Luke040189</entry>
     
-    <!-- SPLASH SCREEN -->
-    <entry key="splash_screen">#ff000000</entry>
+    <!-- General: Wallpaper nyala, dim 75% biar teks kebaca -->
+    <entry key="wallpaper">true</entry>
+    <entry key="translucent_system_bars">true</entry>
+    <entry key="background_dim">75</entry> 
+    <entry key="uppercase_buttons">false</entry> <!-- iOS gak suka huruf besar semua -->
+    <entry key="menu_overlap_anchor">true</entry>
+    <entry key="bold_grid_primary_text">false</entry>
+
+    <!-- Colors: iOS System Blue (#0A84FF) & System Gray (#8E8E93) -->
+    
+    <!-- Background (Transparan, nembus ke wallpaper) -->
+    <entry key="bg_bar_tab">#00000000</entry>
+    <entry key="bg_page">#00000000</entry>
+    <entry key="bg_bar_tools">#00000000</entry>
+    <entry key="bg_bar_action">#00000000</entry>
+    <entry key="bg_bar_main">#00000000</entry>
+
+    <!-- Pop-up (Kaca gelap semi-transparan ala iOS biar kebaca) -->
+    <entry key="tint_popup_bg">#E61C1C1E</entry> 
+    <entry key="highlight_popup_controls">#4D0A84FF</entry>
+    <entry key="highlight_popup_list_item">#4D0A84FF</entry>
+
+    <!-- Teks Utama (Putih bersih & Abu-abu terang) -->
+    <entry key="text_grid_primary">#FFFFFFFF</entry>
+    <entry key="text_grid_secondary">#FF8E8E93</entry>
+    <entry key="text_bar_main_primary">#FFFFFFFF</entry>
+    <entry key="text_bar_main_secondary">#FF8E8E93</entry>
+    <entry key="text_bar_tab_default">#FF8E8E93</entry>
+    <entry key="text_bar_tab_selected">#FFFFFFFF</entry>
+    <entry key="text_popup_primary">#FFFFFFFF</entry>
+    <entry key="text_popup_secondary">#FF8E8E93</entry>
+    <entry key="text_edit_box">#FFFFFFFF</entry>
+    <entry key="text_edit_box_hint">#FF8E8E93</entry>
+    <entry key="text_filter_box">#FFFFFFFF</entry>
+    <entry key="text_filter_box_hint">#FF8E8E93</entry>
+
+    <!-- Aksen Biru iOS (Tombol & Link) -->
+    <entry key="text_button">#FF0A84FF</entry>
+    <entry key="text_link">#FF0A84FF</entry>
+    <entry key="text_link_pressed">#FF5E5CE6</entry>
+    <entry key="text_popup_header">#FF0A84FF</entry>
+
+    <!-- Highlight (Warna kotak pas dipilih, biru transparan ala iOS) -->
+    <entry key="highlight_grid_item">#4D0A84FF</entry>
+    <entry key="highlight_bar_main_buttons">#4D0A84FF</entry>
+    <entry key="highlight_bar_action_buttons">#4D0A84FF</entry>
+    <entry key="highlight_bar_tab_buttons">#4D0A84FF</entry>
+    <entry key="highlight_bar_tool_buttons">#4D0A84FF</entry>
+
+    <!-- Ikon-ikon -->
+    <entry key="tint_bar_main_icons">#FF0A84FF</entry> <!-- Ikon bar atas jadi biru iOS -->
+    <entry key="tint_bar_action_icons">#FF0A84FF</entry>
+    <entry key="tint_bar_tools_icons">#FFFFFFFF</entry>
+    <entry key="tint_bar_tab_icons">#FFFFFFFF</entry>
+    <entry key="tint_folder">#FF0A84FF</entry> <!-- Folder jadi biru iOS -->
+    <entry key="tint_grid_item">#FFFFFFFF</entry>
+    <entry key="tint_popup_icons">#FF0A84FF</entry>
+    <entry key="tint_scroll_thumbs">#66FFFFFF</entry>
+    <entry key="tint_progress_bar">#FF0A84FF</entry>
+    <entry key="tint_progress_track">#332C2C2E</entry>
+
+    <!-- Garis Pemisah (Sangat tipis dan subtle ala iOS) -->
+    <entry key="tint_divider_files">#3338383A</entry>
+    <entry key="tint_divider_popup_list">#3338383A</entry>
+    <entry key="tint_divider_settings">#3338383A</entry>
+    <entry key="tint_tab_indicator">#00000000</entry>
+    <entry key="tint_tab_indicator_selected">#FF0A84FF</entry>
+    
+    <!-- System Bars -->
+    <entry key="tint_status_bar">#00000000</entry>
+    <entry key="tint_navigation_bar">#00000000</entry>
 </properties>
