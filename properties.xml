@@ -7,18 +7,23 @@
     <entry key="wallpaper">true</entry>
     <entry key="translucent_system_bars">true</entry>
     <entry key="background_dim">75</entry> 
-    <entry key="uppercase_buttons">false</entry> <!-- iOS gak suka huruf besar semua -->
+    <entry key="uppercase_buttons">false</entry> 
     <entry key="menu_overlap_anchor">true</entry>
     <entry key="bold_grid_primary_text">false</entry>
 
-    <!-- Colors: iOS System Blue (#0A84FF) & System Gray (#8E8E93) -->
-    
     <!-- Background (Transparan, nembus ke wallpaper) -->
     <entry key="bg_bar_tab">#00000000</entry>
     <entry key="bg_page">#00000000</entry>
     <entry key="bg_bar_tools">#00000000</entry>
     <entry key="bg_bar_action">#00000000</entry>
     <entry key="bg_bar_main">#00000000</entry>
+
+    <!-- MANTRA KHUSUS MENU SAMPING (DRAWER) -->
+    <entry key="bg_drawer">#E61C1C1E</entry> <!-- Background kaca gelap -->
+    <entry key="tint_drawer_icons">#FF0A84FF</entry> <!-- Ikon jadi biru iOS -->
+    <entry key="highlight_drawer_item">#4D0A84FF</entry> <!-- Sorotan biru transparan -->
+    <entry key="text_drawer_primary">#FFFFFFFF</entry>
+    <entry key="text_drawer_secondary">#FF8E8E93</entry>
 
     <!-- Pop-up (Kaca gelap semi-transparan ala iOS biar kebaca) -->
     <entry key="tint_popup_bg">#E61C1C1E</entry> 
@@ -53,11 +58,11 @@
     <entry key="highlight_bar_tool_buttons">#4D0A84FF</entry>
 
     <!-- Ikon-ikon -->
-    <entry key="tint_bar_main_icons">#FF0A84FF</entry> <!-- Ikon bar atas jadi biru iOS -->
+    <entry key="tint_bar_main_icons">#FF0A84FF</entry> 
     <entry key="tint_bar_action_icons">#FF0A84FF</entry>
     <entry key="tint_bar_tools_icons">#FFFFFFFF</entry>
     <entry key="tint_bar_tab_icons">#FFFFFFFF</entry>
-    <entry key="tint_folder">#FF0A84FF</entry> <!-- Folder jadi biru iOS -->
+    <entry key="tint_folder">#FF0A84FF</entry> 
     <entry key="tint_grid_item">#FFFFFFFF</entry>
     <entry key="tint_popup_icons">#FF0A84FF</entry>
     <entry key="tint_scroll_thumbs">#66FFFFFF</entry>
